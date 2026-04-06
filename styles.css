@@ -93,9 +93,13 @@ picture {
     place-content: center;
 }
 #skip-links {
+    color: var(--turquoise-blue);
+    left: 50%;
+    position: absolute;
     transform: translateY(-100%);
 }
-#skip-links:focus-within {
+#skip-links:focus {
+    color: var(--deep-navy);
     transform: translateY(0%);
 }
 nav {
