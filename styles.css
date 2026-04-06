@@ -92,6 +92,12 @@ picture {
     display: grid;
     place-content: center;
 }
+#skip-links {
+    transform: translateY(-100%);
+}
+#skip-links:focus-within {
+    transform: translateY(0%);
+}
 nav {
     grid-row: 1/2;
     text-align:center;
